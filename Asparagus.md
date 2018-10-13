@@ -1,3 +1,7 @@
+# Top Level Things?
+
+
+# 'Daily' Notes:
 ## 10/12/18
 
 I made this basic recipe of asparagus in pan with oil, butter, salt, garlic, black pepper, hot red pepper bits.
@@ -16,3 +20,7 @@ Original recipe:
 `https://www.allrecipes.com/recipe/18318/pan-fried-asparagus/`
 
 ### Result
+1. Salt is key in this dish. Not too much. Not too little. Will take time, I think.
+2. I'd like to play with the crunchiness of this dish.  Could I make the outside burn a bit more, or crispy somehow? Inside is rough and chewy. Hm.
+3. For a special occasion, consider just cutting off the tips of these.  These are soooo delicious.  Perhaps consider ratio of tips to non-tips somehow.
+4. 
