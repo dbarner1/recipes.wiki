@@ -1,5 +1,10 @@
 # Top Level Things?
 
+# Things to actually test
+Nothing 
+
+# Scratchpad of tests
+1. Cut off ends. Cut rest of it in half. Splice these halves.  Serve heads. Do something else with other parts.
 
 # 'Daily' Notes:
 ## 10/12/18
