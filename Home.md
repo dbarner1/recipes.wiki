@@ -3,7 +3,7 @@ If recipes are codified, chunked into re-usable components, and formed into a co
 
 We aim to test this thesis via the directions in our [[Testing Manifesto]].
 
-We've proven success of this mission via our [[Proven recipes]]
+We've proven success of this mission via our [[Proven recipes]].
 
 We're working on the following recipes:
 * [[Pizza]]
