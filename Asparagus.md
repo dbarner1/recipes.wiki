@@ -12,4 +12,7 @@ I made this basic recipe of asparagus in pan with oil, butter, salt, garlic, bla
 7. Expect kick ass garlic infused, crispy as fuck, chewy asparagus.
 ```
 
+Original recipe:
+`https://www.allrecipes.com/recipe/18318/pan-fried-asparagus/`
+
 ### Result
