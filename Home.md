@@ -1,4 +1,4 @@
-Welcome to the Recipe-Journey wiki!
+* [[Testing Manifesto]]
 
 * [[Pizza]]
 * [[Asparagus]]
