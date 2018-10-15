@@ -25,7 +25,4 @@ Fat
 Acid
 Heat
 
-Things I’m thinking about
-Rice + soy sauce
-
 
