@@ -1,5 +1,6 @@
 Hypotheses:
-I think food should be cooked according to adjectives.
+1. I think food should be cooked according to adjectives. 
+2. I think learning cooking is a mixture of using what you have, and planning a new recipe to learn.  Some waste happens (food, cost) but ultimately progress is made.
 
 Consider:
 Tastes
