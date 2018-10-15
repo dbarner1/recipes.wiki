@@ -8,3 +8,4 @@ We've proven success of this mission via our [[Proven recipes]].
 We're working on the following recipes:
 * [[Pizza]]
 * [[Asparagus]]
+* [[Veggie stir fry]]
