@@ -9,3 +9,6 @@ We're working on the following recipes:
 * [[Pizza]]
 * [[Asparagus]]
 * [[Veggie stir fry]]
+
+Other things that we're just thinking on:
+* [[Relationship of Acid, Fat, Heat, Salt]]
