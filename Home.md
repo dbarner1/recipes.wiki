@@ -12,3 +12,4 @@ We're working on the following recipes:
 
 Other things that we're just thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
+* [[Recipe Idea Bin]]
