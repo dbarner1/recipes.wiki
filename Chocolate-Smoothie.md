@@ -1,7 +1,7 @@
 1. Put all these things in a blender cup:
 - 1.5 frozen bananas
-- A little over 1 teaspoon of peanut butter
 - 1 teaspoon of cacao powder
+- A little over 1 teaspoon of peanut butter
 - 1 teaspoon of a mix of whatever you have from this mix: chia seeds/flax seeds/hemp hearts
 - Fill 1/3 of the way with almond milk.
 
