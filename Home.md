@@ -1,9 +1,9 @@
-The missions of this repo is to confirm the hypothesis that:
-If recipes are codified, chunked into re-usable components, and formed into a common language, that innovation could be shared, enjoyed, and produced faster, while staying :100: delicious.
+Processes
+* [[How I cook with recipes]]
+* [[How I prepare for cooking]]
 
-We aim to test this thesis via the directions in our [[Testing Manifesto]].
 
-We've proven success of this mission via our [[Proven recipes]].
+[[Proven recipes]]
 
 The following recipes kick ass:
 Lunch/Dinner
@@ -16,6 +16,9 @@ Lunch/Dinner
 Breakfast
 
 
-Other things that we're just thinking on:
+Other things that I'm thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
 * [[Recipe Idea Bin]]
+
+
+If I ever feel I want to test things, check out [[Testing Manifesto]].
