@@ -1,0 +1,4 @@
+-Find all ingredients I have
+-Put them on the kitchen table
+-See which ones I don't have, or the amounts I don't have
+-Put them on a list.  Bring list to grocery store.
