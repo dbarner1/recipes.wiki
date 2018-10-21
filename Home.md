@@ -6,10 +6,15 @@ We aim to test this thesis via the directions in our [[Testing Manifesto]].
 We've proven success of this mission via our [[Proven recipes]].
 
 The following recipes kick ass:
+Lunch/Dinner
 * [[Pizza]]
 * [[Asparagus]]
 * [[Veggie stir fry]]
 * [[Thai carrot sweet potato soup]]
+* [[Toasted bread with dip]]
+
+Breakfast
+
 
 Other things that we're just thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
