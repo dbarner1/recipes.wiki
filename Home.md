@@ -5,10 +5,11 @@ We aim to test this thesis via the directions in our [[Testing Manifesto]].
 
 We've proven success of this mission via our [[Proven recipes]].
 
-We're working on the following recipes:
+The following recipes kick ass:
 * [[Pizza]]
 * [[Asparagus]]
 * [[Veggie stir fry]]
+* [[Thai carrot sweet potato soup]]
 
 Other things that we're just thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
