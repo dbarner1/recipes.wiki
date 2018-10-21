@@ -14,6 +14,7 @@ Lunch/Dinner
 * [[Toasted bread with dip]]
 
 Breakfast
+* [[Chocolate Smoothie]]
 
 
 Other things that I'm thinking on:
