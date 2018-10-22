@@ -15,7 +15,7 @@ Lunch/Dinner
 
 Breakfast
 * [[Chocolate Smoothie]]
-
+* [[Home Fries]]
 
 Other things that I'm thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
