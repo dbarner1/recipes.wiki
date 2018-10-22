@@ -1,0 +1,1 @@
+https://www.allrecipes.com/recipe/71803/quick-and-easy-home-fries/
