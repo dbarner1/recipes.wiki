@@ -11,6 +11,8 @@ Lunch/Dinner
 
 Breakfast
 * [[Chocolate Smoothie]]
+* [[Lemon chia seed protein bars]]
+* [[Tomato toast with macadamia ricotta]]
 
 Other things that I'm thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
