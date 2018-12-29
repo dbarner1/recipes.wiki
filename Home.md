@@ -8,6 +8,7 @@ Lunch/Dinner
 * [[Veggie stir fry]]
 * [[Thai carrot sweet potato soup]]
 * [[Toasted bread with dip]]
+* [[Instant Pot: Vegetarian Chili]]
 
 Breakfast
 * [[Chocolate Smoothie]]
