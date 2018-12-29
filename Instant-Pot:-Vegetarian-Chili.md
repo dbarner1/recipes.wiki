@@ -40,6 +40,7 @@ Sliced avocado
 Shredded cheese
 Crushed tortilla chips
 Sour cream
+```
 
 ```
 1. Prep ingredients.
