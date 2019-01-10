@@ -9,6 +9,9 @@ Lunch/Dinner
 * [[Thai carrot sweet potato soup]]
 * [[Toasted bread with dip]]
 * [[Instant Pot: Vegetarian Chili]]
+* [[Sweet potato fries]]
+* [[Toasting nuts and seeds]]
+* [[Perfect Veggie Burger]]
 
 Breakfast
 * [[Chocolate Smoothie]]
