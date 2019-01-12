@@ -13,6 +13,10 @@ Lunch/Dinner
 * [[Toasting nuts and seeds]]
 * [[Perfect Veggie Burger]]
 
+Snacks
+* [[Salt and Vinegar roasted chickpeas]]
+
+
 Breakfast
 * [[Chocolate Smoothie]]
 * [[Lemon chia seed protein bars]]
