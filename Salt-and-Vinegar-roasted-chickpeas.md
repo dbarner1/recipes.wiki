@@ -1,8 +1,10 @@
-1 15 ounce can chickpeas, drained and rinsed
-2 1/2 cups white vinegar
-1 teaspoon extra virgin olive oil
-1/2 tea spoon salt.
+Ingredients
+* 1 15 ounce can chickpeas, drained and rinsed
+* 2 1/2 cups white vinegar
+* 1 teaspoon extra virgin olive oil
+* 1/2 tea spoon salt.
 
+Plan
 1. Mix chickpeas with vinegar in medium saucepan.
 2. Add dash of salt.
 3. Bring vinegar to boil, and cook for 30 seconds.
