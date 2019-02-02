@@ -55,7 +55,7 @@ Sour cream
 10. Stir in rest of broth and quinoa.
 11. Top with tomato sauce. DON'T stir.
 12. Cover and seal instant pot.
-13. Cook on HIGH for 8 minutes.
+13. PRESSURE Cook on HIGH for 8 minutes.
 14. Immediately release pressure, and open lid slowledy.
 15. Turn the pot to OFF.
 16. Stir in black beans, kidney beans, sugar.
