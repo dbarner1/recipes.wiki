@@ -3,6 +3,7 @@ Processes
 * [[How I prepare for cooking]]
 
 Lunch/Dinner
+* [[French Baguette in clay pot thing]]
 * [[Pizza]]
 * [[Asparagus]]
 * [[Veggie stir fry]]
