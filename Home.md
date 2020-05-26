@@ -17,11 +17,16 @@ Lunch/Dinner
 Snacks
 * [[Salt and Vinegar roasted chickpeas]]
 
-
 Breakfast
 * [[Chocolate Smoothie]]
 * [[Lemon chia seed protein bars]]
 * [[Tomato toast with macadamia ricotta]]
+
+Blogs recommended to me
+* https://thewoksoflife.com/
+
+Blogs that rock:
+* TBD
 
 Other things that I'm thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
