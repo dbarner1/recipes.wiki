@@ -33,4 +33,4 @@ Other things that I'm thinking on:
 * [[Recipe Idea Bin]]
 
 If I ever feel I want to test things... 
-* [[Testing Manifesto]]
+* [[Testing Thoughts]]
