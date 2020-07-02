@@ -15,6 +15,8 @@
 ### Future
 * Pre-heat water to a higher temperature.
 
+## Ongoing Test 2: "What do I like to make in this thing?"
+* Steak is good. Mashed potatoes likely have no difference between boiling a potato and sous videing.  Carrots undecided.
 
 # Answers
 ## "Start up heating time": 
