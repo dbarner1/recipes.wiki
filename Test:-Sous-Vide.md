@@ -9,7 +9,8 @@
 * Control setup is: 16 quart tank, polycarbonate.  Height roughly 11 inches. Width roughly 9 inches. Semi-round corners. Capped with baking sheet protector flimsy thing. Preheat water to 123F before starting.
 * Time to heat up to 185F:  
 ### Next steps
-* Keep control setup going. Log data on 
+* Keep control setup going. Log time to heat up given different target temps.
+
 
 # Answers
 ## "Start up heating time": 
