@@ -19,6 +19,7 @@
 
 ## Ongoing Test 2: "What do I like to make in this thing?"
 * Steak is good. Mashed potatoes likely have no difference between boiling a potato and sous videing.  Carrots undecided.
+* Steak cooked to 129.7F on inside after bath.  142.1F after sear. 💪 
 
 # Answers
 ## "Start up heating time": 
