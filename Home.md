@@ -32,4 +32,5 @@ Other things that I'm thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
 * [[Recipe Idea Bin]]
 
-If I ever feel I want to test things... [[Testing Manifesto]].
+If I ever feel I want to test things... 
+* [[Testing Manifesto]]
