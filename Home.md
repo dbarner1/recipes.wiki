@@ -1,8 +1,13 @@
 Processes
 * [[How I cook with recipes]]
 * [[How I prepare for cooking]]
+* [[How I experiment]]
 
-Lunch/Dinner
+Dave's Test Kitchen
+* [[Testing Thoughts]]
+
+Recipes
+- Lunch/Dinner
 * [[French Baguette in clay pot thing]]
 * [[Pizza]]
 * [[Asparagus]]
@@ -14,10 +19,10 @@ Lunch/Dinner
 * [[Toasting nuts and seeds]]
 * [[Perfect Veggie Burger]]
 
-Snacks
+- Snacks
 * [[Salt and Vinegar roasted chickpeas]]
 
-Breakfast
+- Breakfast
 * [[Chocolate Smoothie]]
 * [[Lemon chia seed protein bars]]
 * [[Tomato toast with macadamia ricotta]]
@@ -32,5 +37,3 @@ Other things that I'm thinking on:
 * [[Relationship of Acid, Fat, Heat, Salt]]
 * [[Recipe Idea Bin]]
 
-If I ever feel I want to test things... 
-* [[Testing Thoughts]]
