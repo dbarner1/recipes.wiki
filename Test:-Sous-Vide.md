@@ -7,9 +7,13 @@
 # Data
 ## Ongoing Test 1: "Start up heating time" - How fast does water heat up, with "control" setup
 * Control setup is: 16 quart tank, polycarbonate.  Height roughly 11 inches. Width roughly 9 inches. Semi-round corners. Capped with baking sheet protector flimsy thing. Preheat water to 123F before starting.
-* Time to heat up to 185F:  
+* Time to heat up to 185F: 1hr 25m 21s
+
 ### Next steps
-* Keep control setup going. Log time to heat up given different target temps.
+* Keep control setup going. Test other temperatures.
+
+### Future
+* Pre-heat water to a higher temperature.
 
 
 # Answers
