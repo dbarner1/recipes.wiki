@@ -3,8 +3,9 @@
 
 # Questions
 - Start up heating time:  appears to be slow. Testing ways to speed up start up heat time. Believe to be the biggest blocker to regular cooking.
+- Test 2: What do I like to make in this thing?
 
-# Data
+# Test Details
 ## Ongoing Test 1: "Start up heating time" - How fast does water heat up, with "control" setup
 ### Data
 * Control setup is: 16 quart tank, polycarbonate.  Height roughly 11 inches. Width roughly 9 inches. Semi-round corners. Capped with baking sheet protector flimsy thing. Preheat water to 123F before starting.
