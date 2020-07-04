@@ -10,10 +10,13 @@
 ## Ongoing Test 1: "What's the perfect taco shell consistency?" - I think the Chalupa was getting to the right answer.  Crunchy, with bubbles.  Soft enough to fold or bend.
 
 ### Data
-* None logged
+* Tested: https://www.food.com/recipe/taco-bell-chalupa-copycat-81138
+- Make sure the dough is rolled thin. Consider try frying with different oils for flavor.  Maybe seasoning?
+- very good though. More chewy than crunchy. golden brown. 
+- cast iron helpful?
 
 ### Next steps
-* Test and reflect: https://www.food.com/recipe/taco-bell-chalupa-copycat-81138
+* Next batch: thinner roll, try seasoning. Higher fry temp. 
 
 ### Future
 * TBD
