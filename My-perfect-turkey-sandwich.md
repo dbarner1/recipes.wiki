@@ -5,6 +5,12 @@
 
 https://cooking.nytimes.com/recipes/1013467-mustard-vinaigrette
 
+Spicy mayo:
+1 cup mayonnaise
+1 tablespoon hot sauce or siracha
+1 tablespoon lime juice can replace with lemon juice
+1 teaspoon cajun seasoning or taco seasoning or chili powder
+
 ### Testing
 - Try peppadews in place of lettuce 
 
