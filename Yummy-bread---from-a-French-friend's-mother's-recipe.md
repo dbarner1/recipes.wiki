@@ -17,6 +17,6 @@ Round I: prepare ingredients and let sit.
 5. Put the bread in a baking pan, put a dish towel on top (to avoid drafts) and leave it for at least 2h at room temperature (not too cool).
 
 Round II: Cook
-1. Pre-heat the oven WITH the sassafras clay dude at 392F (no turning heat). 
+1. Pre-heat the oven WITH the sassafras clay at 392F (no turning heat). 
 2. Once the oven is warm, put the bread in the oven for 30 minutes.
 3. When it's ready, transfer it to a cooling raack. Leaving it in the baking pan otherwise gets it humid and soft (boo). 
