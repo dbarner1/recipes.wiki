@@ -10,6 +10,7 @@ Dave's Test Kitchen
 Recipes
 - Lunch/Dinner
 * [[French Baguette in clay pot thing]]
+* [[Authentic bread - from a French friend's mother's recipe]] 
 * [[Pizza]]
 * [[Asparagus]]
 * [[Veggie stir fry]]
