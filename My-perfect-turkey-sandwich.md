@@ -1,7 +1,7 @@
 ### Elements of a perfect turkey sandwich
 - **The bread** - Crunchy exterior, soft, chewy interior. Built strongly enough to hold the elements together.  Built gently enough to almost melt in your mouth, in a non-chocolatey way - but more of a marshmallowy way
 - **Textures** - Crunch (Onion)
-- **Favorite ingredients* - Onion, mustard, turkey, tomato, cheese
+- **Favorite ingredients** - Onion, mustard, turkey, tomato, cheese
 
 ### Testing
 - Try peppadews in place of lettuce 
