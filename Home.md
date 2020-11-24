@@ -26,6 +26,7 @@ Recipes
   * [[Roasted Veggies]]
   * [[Stuffing]]
   * [[Au gratin potatoes]]
+  * [[Sweet potato marshellow casserole]]
 
 * Snacks
   * [[Salt and Vinegar roasted chickpeas]]
