@@ -3,37 +3,37 @@ Processes
 * [[How I prepare for cooking]]
 * [[How I experiment]]
 
-Dave's Test Kitchen
+The lab
 * [[Testing Thoughts]]
 * [[Tests]]
 
 Recipes
-- Lunch/Dinner
-* [[French Baguette in clay pot thing]]
-* [[Yummy bread - from a French friend's mother's recipe]] 
-* [[My perfect turkey sandwhich]]
-* [[Pizza]]
-* [[Asparagus]]
-* [[Veggie stir fry]]
-* [[Thai carrot sweet potato soup]]
-* [[Toasted bread with dip]]
-* [[Instant Pot: Vegetarian Chili]]
-* [[Sweet potato fries]]
-* [[Toasting nuts and seeds]]
-* [[Perfect Veggie Burger]]
+* Lunch/Dinner
+  * [[French Baguette in clay pot thing]]
+  * [[Yummy bread - from a French friend's mother's recipe]] 
+  * [[My perfect turkey sandwhich]]
+  * [[Pizza]]
+  * [[Asparagus]]
+  * [[Veggie stir fry]]
+  * [[Thai carrot sweet potato soup]]
+  * [[Toasted bread with dip]]
+  * [[Instant Pot: Vegetarian Chili]]
+  * [[Sweet potato fries]]
+  * [[Toasting nuts and seeds]]
+  * [[Perfect Veggie Burger]]
 
-- Sides
-* [[Roasted Veggies]]
-* [[Stuffing]]
-* [[Au gratin potatoes]]
+* Sides
+  * [[Roasted Veggies]]
+  * [[Stuffing]]
+  * [[Au gratin potatoes]]
 
-- Snacks
-* [[Salt and Vinegar roasted chickpeas]]
+* Snacks
+  * [[Salt and Vinegar roasted chickpeas]]
 
-- Breakfast
-* [[Chocolate Smoothie]]
-* [[Lemon chia seed protein bars]]
-* [[Tomato toast with macadamia ricotta]]
+* Breakfast
+  * [[Chocolate Smoothie]]
+  * [[Lemon chia seed protein bars]]
+  * [[Tomato toast with macadamia ricotta]]
 
 Blogs recommended to me
 * https://thewoksoflife.com/
