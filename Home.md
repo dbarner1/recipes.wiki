@@ -22,6 +22,11 @@ Recipes
 * [[Toasting nuts and seeds]]
 * [[Perfect Veggie Burger]]
 
+- Sides
+* [[Roasted Veggies]]
+* [[Stuffing]]
+* [[Au gratin potatoes]]
+
 - Snacks
 * [[Salt and Vinegar roasted chickpeas]]
 
